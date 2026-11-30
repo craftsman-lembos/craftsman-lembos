@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="craftsmen.jpg" alt="Three shipwrights build a wooden ship by lamplight: one fits a plank with a mallet, one holds a frame, one carries an oar, and the ship's plans lie on the bench." width="480">
+</p>
+
 ### craftsman-lembos
 
 The account the maintainers of [Lembos](https://lembos.dev) commit, tag and release as. Every commit and tag it makes
