@@ -6,8 +6,7 @@
 
 ### craftsman-lembos
 
-The account the maintainers of [Lembos](https://lembos.dev) commit, tag and release as. Every commit and tag it makes
-is signed, so GitHub shows it as verified.
+The maintainer of [Lembos](https://lembos.dev). Every commit and tag is signed, so GitHub shows it as verified.
 
 Lembos lives in the [lembosproj](https://github.com/lembosproj) organisation:
 
