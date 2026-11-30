@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="craftsmen.jpg" alt="Three shipwrights build a wooden ship by lamplight: one fits a plank with a mallet, one holds a frame, one carries an oar, and the ship's plans lie on the bench." width="480">
+  <a href="https://lembos.dev">
+    <img src="banner.jpg" alt="Lembos: the control plane for how software is deployed, configured and governed. Beside it, three shipwrights build a wooden ship by lamplight." width="100%">
+  </a>
 </p>
 
 ### craftsman-lembos
